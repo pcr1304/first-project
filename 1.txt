@@ -1,0 +1,4 @@
+Iam Pranathi Chennupalli 
+This is my first Github project
+I have learned about Github and git from youtube videos of apna_college and vamsi bhavani
+Before knowing anything i thought git and github are same,now i have got some knowledge about these terms
